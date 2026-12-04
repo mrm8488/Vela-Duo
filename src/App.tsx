@@ -148,7 +148,7 @@ export default function App() {
             onClick={() => setActiveTab('breathe')}
             className="font-display text-xl font-medium tracking-tight text-slate-900 dark:text-[#F4F7F5] whitespace-nowrap shrink-0 cursor-pointer"
           >
-            Vela Duo
+            PRANads
           </button>
 
           {/* Zone 2: 4 Clean Single-Line Nav Links (desktop/tablet) */}
